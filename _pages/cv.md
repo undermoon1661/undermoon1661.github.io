@@ -15,7 +15,7 @@ redirect_from:
 Education
 ======
 * **M.S. student**, Department of AI Convergence Security, Soongsil University, Sep. 2026 – Present
-  * Advisor: Prof. Jinhong Jung (DM Lab)
+  * Advisor: Prof. Jinhong Jung (Data Mining Lab)
 * **Bachelor's degree**, School of Software, Soongsil University, 2026
 
 Research Interests
