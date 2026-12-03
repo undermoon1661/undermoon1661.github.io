@@ -23,10 +23,10 @@ repository               : "undermoon1661/undermoon1661.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"   # TODO: 프로필 사진을 images/ 폴더에 넣고 파일명으로 교체
+  avatar           : "profile.png"
   name             : "Gyuwon Je (제규원)"
   pronouns         : # example: "she/her"  
-  bio              : "M.S. Student @ DM Lab, Soongsil University"
+  bio              : "M.S. Student @ Data Mining Lab, Soongsil University"
   location         : "Seoul, Korea"
   employer         : "Soongsil University"
   uri              : # URL
